@@ -1,0 +1,13 @@
+.body{
+    background-color: darkolivegreen;
+}
+h1{
+    color:burlywood;
+    margin-left: 20px;
+}
+.alan-sans {
+    font-family: "Alan Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 48px;
+    font-style: normal;
+}
